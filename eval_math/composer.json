@@ -1,0 +1,5 @@
+{
+    "require": {
+        "tramasec/eval-math": "2.6"
+    }
+}

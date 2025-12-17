@@ -1,0 +1,44 @@
+[
+    {
+        "id": 0,
+        "title": "Varlık Envanteri Oluşturulması",
+        "start": "2021-10-22",
+        "end": "2021-10-22"
+    },
+    {
+        "id": 1,
+        "title": "Risk Analizi & Risk Değerlendirme",
+        "start": "2021-11-01",
+        "end": "2021-11-28"
+    },
+    {
+        "id": 2,
+        "title": "Politika Oluşturulması",
+        "start": "2021-10-26",
+        "end": "2021-11-30"
+    },
+    {
+        "id": 3,
+        "title": "Prosedür Oluşturulması",
+        "start": "2021-10-28",
+        "end": "2021-11-30"
+    },
+    {
+        "id": 4,
+        "title": "El Kitabı Oluşturulması",
+        "start": "2021-10-28",
+        "end": "2021-11-30"
+    },
+    {
+        "id": 5,
+        "title": "Talimat Oluşturulması",
+        "start": "2021-11-09",
+        "end": "2021-11-16"
+    },
+    {
+        "id": 6,
+        "title": "Görev Tanımlarının Oluşturulması",
+        "start": "2021-11-02",
+        "end": "2021-11-28"
+    }
+]

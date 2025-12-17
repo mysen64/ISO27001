@@ -1,0 +1,54 @@
+{
+    "packages": [
+        {
+            "name": "tramasec/eval-math",
+            "version": "2.6",
+            "version_normalized": "2.6.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Tramasec/eval-math.git",
+                "reference": "ec18b68424a7720444920fb95f234806c4e6cab9"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Tramasec/eval-math/zipball/ec18b68424a7720444920fb95f234806c4e6cab9",
+                "reference": "ec18b68424a7720444920fb95f234806c4e6cab9",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^5.6 || ^7"
+            },
+            "require-dev": {
+                "php-coveralls/php-coveralls": "^2",
+                "phpunit/phpunit": "^5"
+            },
+            "time": "2019-11-16T03:58:53+00:00",
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Tramasec\\Util\\EvalMath\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD"
+            ],
+            "description": "EvalMath",
+            "keywords": [
+                "EvalMath"
+            ],
+            "support": {
+                "source": "https://github.com/Tramasec/eval-math/tree/2.5"
+            },
+            "install-path": "../tramasec/eval-math"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

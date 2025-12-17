@@ -1,0 +1,32 @@
+{
+    "packages": [
+        {
+            "name": "phpclasses/formula",
+            "version": "0.3.0",
+            "version_normalized": "0.3.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://www.phpclasses.org/install/package/formula.zip"
+            },
+            "require": {
+                "php": "^7.1"
+            },
+            "require-dev": {
+                "phpunit/dbunit": "2.0.*",
+                "phpunit/php-code-coverage": "^4",
+                "phpunit/php-invoker": "1.1.*",
+                "phpunit/phpunit": "5.4.*"
+            },
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "socialist\\formula\\": "src/"
+                }
+            },
+            "install-path": "../phpclasses/formula"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

@@ -1,0 +1,11 @@
+<?php
+session_start();
+unset($_SESSION["kullanici_bilgi"]);
+unset($_SESSION["user_birim"]);
+unset($_SESSION["donem_id"]);
+?>
+<script>
+    window.location.href="default.php";
+</script>
+<?php
+?>

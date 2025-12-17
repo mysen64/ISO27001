@@ -1,0 +1,9 @@
+<?php
+session_start();
+unset($_SESSION["kullanici_bilgi"]);
+?>
+    <script>
+        window.location.href="default.php";
+    </script>
+<?php
+?>
